@@ -1,18 +1,22 @@
 # Ignore Primus local testing logs, temporary files, and flags
 *.log
-Logs/
-Temp/
+*.tmp
+*.bak
+*.rc
+/Logs/
+/Temp/
+/Tools/
 .eula_accepted
+Primus_Winget_Run.bat
 
 # Ignore Primus local testing backups (Prevents leaking system data)
-Backups/
+/Backups/
 *.hiv
 *.bad
 *.wfw
+Restore_Registry.bat
 Primus_NetConfig_*.txt
-
-# Ignore downloaded utility payloads
-Tools/
+Primus_NetReset_*.txt
 
 # Ignore generated binaries and release archives
 *.exe
